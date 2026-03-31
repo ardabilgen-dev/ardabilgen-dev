@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Arda 👋
 
-<!--
-**ardabilgen-dev/ardabilgen-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student at Koç University  
+💻 Interested in AI, Backend Development, and Software Engineering  
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- 🕒 Pomodoro Timer App (JavaFX + SQLite)
+- ⚽ Football Scouting Game (Unity / C#)
+- 🌐 Spring Boot Backend API (in progress)
+- 📊 AI Projects (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Java, Python, C, C#
+- Spring Boot (learning)
+- SQL (SQLite, PostgreSQL)
+- Git & GitHub
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/arda-bilgen
