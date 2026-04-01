@@ -6,7 +6,7 @@
 ## 🚀 Projects
 - 🕒 Pomodoro Timer App (JavaFX + SQLite)
 - ⚽ Football Scouting Game (Unity / C#)
-- 🌐 Spring Boot Backend API (in progress)
+- 🌐 Spring Boot Backend API
 - 📊 AI/ML Projects (in progress)
 
 ## 🛠️ Tech Stack
